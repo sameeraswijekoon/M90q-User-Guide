@@ -101,9 +101,10 @@ html[data-theme="dark"] .step-num{background:#2b2135}
 .port-name{font-weight:700;font-size:13.5px;line-height:1.3}
 .port-side{margin-left:auto;color:var(--mut);font-size:11.5px;font-weight:700;letter-spacing:.06em}
 .ports-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px;align-items:start}
+.ports-right{position:sticky;top:6px}
 .ports-grid .port-list{grid-template-columns:1fr;margin-top:0}
 .ports-grid .port-panel{margin-top:14px}
-@media(max-width:900px){.ports-grid{grid-template-columns:1fr}.ports-grid .ports-right{order:-1}.ports-grid .port-list{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.ports-grid{grid-template-columns:1fr}.ports-grid .ports-right{order:-1;position:static}.ports-grid .port-list{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.ports-grid .port-list{grid-template-columns:1fr}}
 /* tips / care */
 .tip li,.care li{margin-left:18px;margin-bottom:7px}
