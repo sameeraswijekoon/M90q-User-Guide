@@ -540,7 +540,7 @@ how to set it up, how to use it every day, and how to look after it.</p>
 <button class="pstep" type="button" data-i="4"><span class="n">5</span><span><h4>Switch on - you are ready</h4><p>Monitor on, press the power button on the front of the Tiny, and sign in to Windows 11 Pro. Set your PIN and let the first updates finish.</p></span></button>
 </div>
 <div class="player-stage">
-<svg class="anim-stage" id="setupStage" viewBox="0 0 640 360" role="img" aria-label="Animated diagram of the desktop setup steps">
+<svg class="anim-stage" id="setupStage" viewBox="0 0 640 360" role="img" aria-label="Diagram of the desktop setup steps">
 <defs>
 <linearGradient id="winGrad" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="#1b4f9c"/><stop offset="1" stop-color="#3f8fdb"/>
@@ -850,7 +850,7 @@ how to set it up, how to use it every day, and how to look after it.</p>
 <p style="color:var(--mut);font-size:12.5px;margin-top:12px">All 18 habits play in order. Click a dot to jump, hover to pause. The cards below explain each habit again.</p>
 </div>
 <div class="player-stage">
-<svg class="anim-stage" id="habitStage" viewBox="0 0 520 340" role="img" aria-label="Animated illustrations of the good habits">
+<svg class="anim-stage" id="habitStage" viewBox="0 0 520 340" role="img" aria-label="Illustrations of the good habits">
 <g id="hbase">
 <line x1="26" y1="292" x2="494" y2="292" stroke="#d9d9dc" stroke-width="3"/>
 <rect x="118" y="126" width="182" height="112" rx="9" fill="#2b2135"/>
@@ -1275,7 +1275,7 @@ carePlayer("dn");
 <button class="pstep" type="button" data-i="6"><span class="n">7</span><span><h4>Make it a habit</h4><p>Screen and keyboard weekly if you can, the full clean once a month. Five quiet minutes keeps the set cool, quiet and fast.</p></span></button>
 </div>
 <div class="player-stage">
-<svg class="anim-stage" id="cleanStage" viewBox="0 0 640 360" role="img" aria-label="Animated cleaning guide">
+<svg class="anim-stage" id="cleanStage" viewBox="0 0 640 360" role="img" aria-label="Cleaning guide">
 <line x1="30" y1="302" x2="610" y2="302" stroke="#d9d9dc" stroke-width="2"/>
 <g>
 <rect x="205" y="70" width="250" height="158" rx="10" fill="#26272c"/>
@@ -1774,6 +1774,7 @@ document.addEventListener("keydown", e => {
 });
 document.addEventListener("wheel", e => {
   if (isOver) return;
+  if (e.target && e.target.closest && e.target.closest(".port-list")) return;
   const sb = e.target && e.target.closest ? e.target.closest(".scrollbox, .port-list") : null;
   if (sb) {
     const canDown = e.deltaY > 0 && sb.scrollTop + sb.clientHeight < sb.scrollHeight - 2;
