@@ -50,6 +50,21 @@ nav{position:sticky;top:0;z-index:60;background:linear-gradient(92deg,#4a1458 0%
 .qr-box span{display:block;font-size:13.5px;color:#6f6480;margin:4px 0 16px}
 .qr-close{background:#4a1458;color:#fff;border:0;padding:11px 26px;border-radius:999px;font-weight:800;font-size:14px;cursor:pointer}
 .qr-close:hover{background:#d81b7a}
+.flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0}
+.flow + .flow{border-top:1px dashed var(--line)}
+.fl-lab{font-weight:800;font-size:13px;min-width:86px;color:var(--mut)}
+.fl-lab.good{color:var(--red-d)}
+.fl-box{background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:13.5px;font-weight:600;color:var(--ink)}
+.fl-arr{color:var(--red-d);font-weight:900}
+.bar-row{margin:12px 0 4px}
+.bar-lab{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:700;margin-bottom:5px;color:var(--ink)}
+.bar-lab span:last-child{color:var(--mut);font-weight:600}
+.bar{height:16px;background:#efe7f7;border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px}
+.steps{counter-reset:st;list-style:none;padding:0;margin:12px 0 0}
+.steps li{counter-increment:st;position:relative;padding:0 0 13px 46px;font-size:14.5px;line-height:1.55;color:var(--ink)}
+.steps li::before{content:counter(st);position:absolute;left:0;top:-3px;width:31px;height:31px;border-radius:50%;background:var(--grad);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.lead-list p{margin:0 0 9px;font-size:14.5px;line-height:1.55}
 .qr-card img{width:70px;height:70px;background:#fff;padding:5px;border-radius:10px;display:block}
 .qr-card b{display:block;font-size:13.5px;color:#fff}
 .qr-card span{display:block;font-size:12px;color:#e6dcf2}
@@ -1008,7 +1023,68 @@ how to set it up, how to use it every day, and how to look after it.</p>
 <div class="card rv"><h3>Front for quick, rear for keeps</h3><p>Front ports for pen drives and charging - things that come and go. Rear ports for the keyboard, mouse and printer - things that stay. Your desk stays tidy and cables stop getting knocked loose.</p></div>
 <div class="card rv"><h3>Label before you move</h3><p>Changing desks? Put a small tape label on each cable before unplugging. Reconnecting takes two minutes instead of twenty - and use the Ports section of this guide as your map.</p></div>
 </div>
-</section></div></div><div class="frame" data-title="Expansion" data-hash="expand" data-x="2200" data-y="2740" data-w="1240" data-h="780" data-r="1.0" style="left:2200px;top:2740px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(1.0deg)"><div class="ftag">08 - Expansion</div><div class="scrollbox"><section id="expand">
+</section></div></div><div class="frame" data-title="Restart" data-hash="restart" data-x="2200" data-y="2740" data-w="1240" data-h="780" data-r="1.0" style="left:2200px;top:2740px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(1.0deg)"><div class="ftag">08 - Restart</div><div class="scrollbox"><section id="restart">
+<div class="sec-head"><div class="kick">Restart</div>
+<h2>Restart is the real refresh</h2>
+<p class="sub">Shut down and Restart are not the same. If the PC ever feels slow or strange, choose Restart - it fully refreshes Windows. It fixes more small problems than anything else in this guide.</p></div>
+<div class="grid2">
+<div class="card rv"><h3>Shut down - the kernel only sleeps</h3><p>Windows 11 has a feature called Fast Startup. When you shut down, Windows saves the core of the system - the kernel and the loaded drivers - into a file on the disk, and reads it back at the next switch-on. Starting is quicker, but part of the old system state comes back with it, including any small problem hiding inside it.</p></div>
+<div class="card rv"><h3>Restart - everything loads fresh</h3><p>A restart does not use Fast Startup at all. Windows closes every program, unloads the kernel and every driver from memory, then loads the whole system again from zero. Nothing old is carried over - that is why Restart cures things that Shut down cannot.</p></div>
+</div>
+<div class="card rv"><h3>The difference, in one picture</h3>
+<div class="flow"><span class="fl-lab">Shut down</span><span class="fl-box">Kernel + drivers saved to a disk file</span><span class="fl-arr">&#8594;</span><span class="fl-box">Same state restored at switch-on</span></div>
+<div class="flow"><span class="fl-lab good">Restart</span><span class="fl-box">Kernel + drivers fully unloaded</span><span class="fl-arr">&#8594;</span><span class="fl-box">Windows loaded fresh from zero</span></div>
+</div>
+<div class="sec-head" style="margin-top:26px"><div class="kick">Benefits</div>
+<h2>What a restart fixes</h2></div>
+<div class="grid3">
+<div class="card rv"><h3>Clears the memory completely</h3><p>RAM is emptied in full. Stuck programs, memory leaks and background processes that were slowing the PC down are all gone.</p></div>
+<div class="card rv"><h3>Reloads every driver</h3><p>Display, USB, network and sound drivers load again from scratch - the standard fix for most small device glitches.</p></div>
+<div class="card rv"><h3>Finishes updates properly</h3><p>Many Windows and program updates only complete during a restart. A PC that is never restarted can sit half-updated for weeks.</p></div>
+<div class="card rv"><h3>Resets the network</h3><p>The network adapter and its connections restart cleanly - the first fix for "connected, but nothing loads".</p></div>
+<div class="card rv"><h3>Settles pending work</h3><p>File locks, half-finished installs and queued changes are cleared out instead of being carried forward day after day.</p></div>
+<div class="card rv"><h3>Applies settings fully</h3><p>System and policy changes that wait for a complete reload finally take effect.</p></div>
+</div>
+<div class="card rv"><h3>Make it a habit</h3><p>Restart when the PC feels slow or strange, after installing or removing a program, and when a device misbehaves - and at least once a week even when nothing is wrong. Save your work first, then: Start menu - Power - Restart.</p></div>
+</section></div></div><div class="frame" data-title="Storage Space" data-hash="storage" data-x="3700" data-y="2740" data-w="1240" data-h="780" data-r="-1.3" style="left:3700px;top:2740px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(-1.3deg)"><div class="ftag">09 - Storage Space</div><div class="scrollbox"><section id="storage">
+<div class="sec-head"><div class="kick">Storage</div>
+<h2>Keep free space on the C: drive</h2>
+<p class="sub">Windows lives on the C: drive and needs free room there to do its own work. Keep C: lean and keep your files on a separate D: drive, and the PC stays fast and healthy.</p></div>
+<div class="card rv"><h3>Why C: needs breathing room</h3>
+<p style="font-size:14.5px;line-height:1.55">Windows uses the C: drive as its workbench. Four things are always competing for space on it:</p>
+<div class="lead-list">
+<p><b>Temporary files</b> - programs write temp files to C: while they work, and clear them later. No room, and tasks fail halfway.</p>
+<p><b>The page file</b> - when the memory (RAM) fills up, Windows moves data into a page file on C:. If C: is full, the page file cannot grow and programs start to crash.</p>
+<p><b>Windows Update</b> - updates download to C: and need extra room to unpack and install. A nearly full C: is the most common reason updates fail.</p>
+<p><b>System files</b> - restore points, logs and the Fast Startup file all live on C: as well.</p>
+</div>
+<div class="bar-row"><div class="bar-lab"><span>C: nearly full</span><span>Updates fail - PC slows - programs crash</span></div><div class="bar"><i style="width:94%;background:#d81b7a"></i></div></div>
+<div class="bar-row"><div class="bar-lab"><span>C: with room to spare</span><span>Windows works freely</span></div><div class="bar"><i style="width:62%;background:#177245"></i></div></div>
+<p style="font-size:14.5px;line-height:1.55;margin-top:12px"><b>Rule of thumb:</b> keep at least 15-20 percent of the C: drive free at all times.</p>
+</div>
+<div class="sec-head" style="margin-top:26px"><div class="kick">The D: drive</div>
+<h2>Why a separate D: drive helps</h2></div>
+<div class="grid3">
+<div class="card rv"><h3>Your files survive a Windows repair</h3><p>If Windows on C: ever has to be reset or reinstalled, the D: drive is not touched. Documents, photos and work files stay exactly where they were.</p></div>
+<div class="card rv"><h3>C: stays lean and fast</h3><p>Your data grows on D:, so C: always keeps room for updates, temp files and the page file.</p></div>
+<div class="card rv"><h3>Backups become simple</h3><p>Everything you care about sits in one place. Back up the D: drive and your work is covered.</p></div>
+<div class="card rv"><h3>Big files stop choking Windows</h3><p>Downloads, videos and archives fill D: first - not the drive Windows itself depends on.</p></div>
+<div class="card rv"><h3>A clear split</h3><p>C: is the system, D: is your data. Nothing gets mixed up, and finding things is easier.</p></div>
+<div class="card rv"><h3>Room to grow</h3><p>The SSD in this PC can be split so D: takes the space your data needs, while C: keeps a comfortable size for Windows - the steps are below.</p></div>
+</div>
+<div class="card rv"><h3>Creating a D: drive on this PC</h3>
+<p style="font-size:14.5px;line-height:1.55">This PC has one 512 GB SSD, currently all C:. If there is enough free space, part of it can become a separate D: drive - without deleting anything:</p>
+<ol class="steps">
+<li><b>Back up anything important first.</b> Shrinking is a standard Windows tool, but a backup is the golden rule before any change to a disk.</li>
+<li>Right-click the <b>Start button</b> and open <b>Disk Management</b>.</li>
+<li>Right-click the <b>C: drive</b> and choose <b>Shrink Volume</b>. Enter how much to give the new drive - keep C: at 200 GB or more, so Windows stays comfortable.</li>
+<li>The freed space shows as <b>Unallocated</b>. Right-click it and choose <b>New Simple Volume</b>.</li>
+<li>In the wizard, assign the letter <b>D</b>, format it as <b>NTFS</b>, and name it <b>Data</b> if you like. Click Finish.</li>
+<li>Move your Downloads, Documents and other data folders onto D:, and save new work there from now on.</li>
+</ol>
+<p style="font-size:14.5px;line-height:1.55;margin-top:12px"><b>Two honest notes:</b> the shrink amount Windows offers is often smaller than the free space, because some system files cannot be moved - that is normal. And if any step looks different on your screen, stop there and ask Abans IT to do it with you.</p>
+</div>
+</section></div></div><div class="frame" data-title="Expansion" data-hash="expand" data-x="700" data-y="3800" data-w="1240" data-h="780" data-r="0.6" style="left:700px;top:3800px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(0.6deg)"><div class="ftag">10 - Expansion</div><div class="scrollbox"><section id="expand">
 <div class="sec-head"><div class="kick">Expansion</div>
 <h2>Punch-out ports - and room to grow</h2>
 <p class="sub">Two blank plates on the back of the Tiny (ports 13 and 14 on the Ports page) are not dead ends. They are punch-out ports - made to become the port you need. This page shows what they can become, and every other way this PC can grow.</p></div>
@@ -1063,7 +1139,7 @@ how to set it up, how to use it every day, and how to look after it.</p>
 </div>
 
 <div class="note rv">Fitting punch-out ports, memory, SSDs or PCIe cards is a service job: the part is ordered for this exact model and fitted by Abans service or your IT team, so the machine stays correct and covered. Never open the case yourself - that rule is on the Care page, and it protects your warranty.</div>
-</section></div></div><div class="frame" data-title="Care" data-hash="care" data-x="3700" data-y="2740" data-w="1240" data-h="780" data-r="-1.3" style="left:3700px;top:2740px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(-1.3deg)"><div class="ftag">09 - Care</div><div class="scrollbox"><section id="care">
+</section></div></div><div class="frame" data-title="Care" data-hash="care" data-x="2200" data-y="3800" data-w="1240" data-h="780" data-r="-0.7" style="left:2200px;top:3800px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(-0.7deg)"><div class="ftag">11 - Care</div><div class="scrollbox"><section id="care">
 <div class="sec-head"><div class="kick">Care and safety</div>
 <h2>Look after your desktop</h2>
 <p class="sub">This PC passed MIL-STD-810H military testing for temperature, shock, vibration, humidity and dust - it is built tough. Simple care keeps it at its best, and keeps you comfortable while you use it.</p></div>
@@ -1236,7 +1312,7 @@ carePlayer("dn");
 <div class="card rv"><h3>Sit comfortably - your body is part of the setup</h3><p>Screen about an arm's length away, top of the screen at or just below eye level - tilt the monitor (-5 to +22 degrees) to suit you. Feet flat, back supported, elbows near 90 degrees. Every 20 minutes, look at something far away for 20 seconds. If your eyes tire, turn on Night light (Settings, then System, then Display) and raise text size instead of leaning in.</p></div>
 <div class="card rv"><h3>Moving the PC, and power events</h3><p><b>Moving:</b> shut down fully, unplug everything (label the cables first), carry the Tiny in two hands or its box, and the monitor by its stand. <b>Power cut:</b> if you have a UPS, save and shut down calmly; without one, the PC simply stops - switch it on again when power is stable, and let Windows run its checks. <b>After any surge or lightning strike nearby:</b> if the PC behaves strangely, tell your IT team before using it further.</p></div>
 </div>
-</section></div></div><div class="frame" data-title="Cleaning Guide" data-hash="cleaning" data-x="700" data-y="3800" data-w="1240" data-h="780" data-r="0.6" style="left:700px;top:3800px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(0.6deg)"><div class="ftag">10 - Cleaning Guide</div><div class="scrollbox"><section id="cleaning">
+</section></div></div><div class="frame" data-title="Cleaning Guide" data-hash="cleaning" data-x="3700" data-y="3800" data-w="1240" data-h="780" data-r="0.9" style="left:3700px;top:3800px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(0.9deg)"><div class="ftag">12 - Cleaning Guide</div><div class="scrollbox"><section id="cleaning">
 <div class="sec-head"><div class="kick">Cleaning guide</div>
 <h2>Cleaning guide</h2>
 <p class="sub">Five quiet minutes once a month keeps the set cool, quiet and clean. Follow it step by step, in order.</p></div>
@@ -1401,7 +1477,7 @@ carePlayer("dn");
   render(); restart();
 })();
 </script>
-</section></div></div><div class="frame" data-title="Microsoft Office" data-hash="office" data-x="2200" data-y="3800" data-w="1240" data-h="780" data-r="-0.7" style="left:2200px;top:3800px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(-0.7deg)"><div class="ftag">11 - Microsoft Office</div><div class="scrollbox"><section id="office">
+</section></div></div><div class="frame" data-title="Microsoft Office" data-hash="office" data-x="700" data-y="4860" data-w="1240" data-h="780" data-r="1.1" style="left:700px;top:4860px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(1.1deg)"><div class="ftag">13 - Microsoft Office</div><div class="scrollbox"><section id="office">
 <div class="sec-head"><div class="kick">Microsoft Office</div>
 <h2>Check Office is activated - and fix it if not</h2>
 <p class="sub">Word, Excel and PowerPoint only work fully when Microsoft Office is activated. Checking takes 30 seconds. If yours is not activated yet, the guide below shows both ways to fix it - sign in with the Microsoft account, or type the product key. The pictures are Microsoft's own real screens, taken from Microsoft Support.</p></div>
@@ -1524,7 +1600,7 @@ font-size:13.5px;color:var(--ink);min-height:42px}
   render(); restart();
 })();
 </script>
-</section></div></div><div class="frame" data-title="Help" data-hash="help" data-x="3700" data-y="3800" data-w="1240" data-h="780" data-r="0.9" style="left:3700px;top:3800px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(0.9deg)"><div class="ftag">12 - Help</div><div class="scrollbox"><section id="help">
+</section></div></div><div class="frame" data-title="Help" data-hash="help" data-x="2200" data-y="4860" data-w="1240" data-h="780" data-r="-0.9" style="left:2200px;top:4860px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(-0.9deg)"><div class="ftag">14 - Help</div><div class="scrollbox"><section id="help">
 <div class="sec-head"><div class="kick">Help</div>
 <h2>Something not working? Try this first</h2>
 <p class="sub">Most everyday problems are one loose cable or one setting. Find your problem below and follow the short steps in order - each check takes about a minute. Safety problems come first.</p></div>
@@ -1653,7 +1729,7 @@ font-size:13.5px;color:var(--ink);min-height:42px}
 
 </div>
 <div class="note rv">Still stuck after these checks? Do not open the PC - contact your IT team or Abans service. A photo of the error (Windows key + Shift + S) and the serial number from the label on the Tiny will help them fix it faster.</div>
-</section></div></div><div class="frame" data-title="Support" data-hash="support" data-x="700" data-y="4860" data-w="1240" data-h="780" data-r="1.1" style="left:700px;top:4860px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(1.1deg)"><div class="ftag">13 - Support</div><div class="scrollbox"><section id="support">
+</section></div></div><div class="frame" data-title="Support" data-hash="support" data-x="3700" data-y="4860" data-w="1240" data-h="780" data-r="-0.5" style="left:3700px;top:4860px;width:1240px;height:780px;transform:translate(-50%,-50%) rotate(-0.5deg)"><div class="ftag">15 - Support</div><div class="scrollbox"><section id="support">
 <div class="sec-head"><div class="kick">Support</div>
 <h2>Service and warranty</h2>
 <p class="sub">Keep this guide with the PC - it identifies your exact model and configuration.</p></div>
@@ -1830,6 +1906,8 @@ sGo(startIdx >= 0 ? startIdx : 0);
 
 
 <main class="wrap">
+
+
 
 
 
